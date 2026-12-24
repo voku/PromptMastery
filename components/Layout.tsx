@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { TECHNIQUES } from '../constants';
 import * as Icons from 'lucide-react';
-import { Menu, X, Sun, Moon, Home, Github } from 'lucide-react';
+import { Menu, X, Sun, Moon, Home } from 'lucide-react';
+import { Github } from './BrandIcons';
 
 interface LayoutProps {
   currentTechniqueId: string | null;
